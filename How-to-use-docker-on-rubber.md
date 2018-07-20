@@ -51,7 +51,7 @@
         docker stop cedfc018d4d1 && docker rm cedfc018d4d1
 
 
-8. Run the new one
+8. Run container
 
         docker run --rm -it -p 9603:9600 local/logstash:alice
         docker run  -it -p 9602:9600 local/logstash:alice
