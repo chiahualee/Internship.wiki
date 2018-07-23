@@ -21,8 +21,8 @@ sample bash script
        :wq
 6. activate the script(the script becomes green)
 
-      chmod 755 script.sh
+       chmod 755 script.sh
 
 7. run the script
  
-      ./script.sh
+       ./script.sh
