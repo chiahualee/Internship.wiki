@@ -17,9 +17,9 @@
         "properties": {
            "location": {
            "type": "geo_point"
-              }
              }
             }
            }
           }
+         }
 
