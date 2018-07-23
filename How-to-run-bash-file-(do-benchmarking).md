@@ -1,5 +1,3 @@
-sample bash script
-
 1. create a file
        
        touch script.sh
