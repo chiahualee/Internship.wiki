@@ -8,10 +8,16 @@
 * --format=ALL = Gets all the fields
 * "> test.csv" = Log data goes in the test.csv file
 
+* complete guide on using sacct
+
+       man sacct
 2. Access sacctmgr (sample of node events yesterday) 
        
        sacctmgr show events event=node Start=070918-00:00:00 End=070918-23:59:59 | head
 
+* complete guide on using sacctmgr 
+
+       man sacctmgr
 3. noll db
 
        psql allocations -Ualloc_read -h noll.psc.edu
