@@ -12,4 +12,10 @@
        
        sacctmgr show events event=node Start=070918-00:00:00 End=070918-23:59:59 | head
 
+3. noll db
 
+       psql allocations -Ualloc_read -h noll.psc.edu
+
+4. alloc db
+
+       psql allocations -Ualloc_read -h bell.psc.edu -p 5494
