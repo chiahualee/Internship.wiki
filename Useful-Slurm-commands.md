@@ -6,6 +6,6 @@
 
        squeue -u <username>
 
-3. Submit a batch file
+3. Submit a batch job
 
        sbatch -p GPU-shared --gres=gpu:k80:1 -o ./results/2018-07-23-GPU-k80:1 gpuJob.sh
