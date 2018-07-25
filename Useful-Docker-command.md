@@ -6,4 +6,5 @@
 
        docker rmi <imageid>
 3. change image tag name
-docker tag <old_name> <new_name>
+  
+       docker tag <old_name> <new_name>
