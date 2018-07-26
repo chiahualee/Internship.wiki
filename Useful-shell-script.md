@@ -23,4 +23,12 @@ Output: You are running this script on Linuxsvr.
            echo "Renaming ${PICTURE} to ${DATE}"-${PICTURE}"
            mv ${PICTURE} ${DATE}-${PICTURE}
         done    
- 
+4. while loop to take sinfo screenshot every 15 seconds
+
+        #!/bin/bash
+        while true
+        do
+           DATE=`date +%T` 
+           sinfo > ./sinfos/sinfo_${DATE} 
+           sleep 15 
+        done
