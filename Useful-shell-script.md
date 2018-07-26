@@ -32,3 +32,8 @@ Output: You are running this script on Linuxsvr.
            sinfo > ./sinfos/sinfo_${DATE} 
            sleep 15 
         done
+
+Output: [chiahual@br018 sinfos]$ ls
+sinfo_09:56:33  sinfo_10:05:16  sinfo_10:06:01  sinfo_10:06:46  sinfo_10:07:32
+sinfo_10:04:44  sinfo_10:05:31  sinfo_10:06:16  sinfo_10:07:02  sinfo_10:07:47
+sinfo_10:05:01  sinfo_10:05:46  sinfo_10:06:31  sinfo_10:07:17
