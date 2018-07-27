@@ -25,3 +25,6 @@
 4. alloc db
 
        psql allocations -Ualloc_read -h bell.psc.edu -p 5494
+
+
+* (sacct -S 070918-00:00:00 -E 070918-01:00:00  -aX -P —format Start,End,Submit,state -s COMPLETED,FAILED,CANCELLED,TIMEOUT,OUT_OF_MEMORY)
