@@ -32,11 +32,11 @@ Output: inotify-tools-3.14-8.sdl7.x86_64.rpm  usr
 
 8. move all files inside user to the current directory
 
-         mv usr/* .
+        mv usr/* .
 
 9. remove user directory 
 
-         rm usr -r
+       rm usr -r
 
 10. See what's in the directory after usr is removed
 
