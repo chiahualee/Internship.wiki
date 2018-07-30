@@ -44,16 +44,16 @@ Output: bin  inotify-tools-3.14-8.sdl7.x86_64.rpm  lib64  share
 
 11. See what's in the bin directory   
 
-         ls bin
+        ls bin
 
 Output: inotifywait  inotifywatch
 
 12. export the path 
 
-         export PATH=$PWD/bin:$PATH
+        export PATH=$PWD/bin:$PATH
 
 13. Check again if inotifywait is now accessible  
 
-          which inotifywait
+        which inotifywait
 
 Output: /pylon5/cc5fp8p/chiahual/inotify/bin/inotifywait
