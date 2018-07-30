@@ -1,3 +1,5 @@
+Environment: CentOS
+
 1. to know if a package is already downloaded
             
         which inotifywait
