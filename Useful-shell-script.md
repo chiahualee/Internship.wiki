@@ -39,11 +39,11 @@ sinfo_10:04:44  sinfo_10:05:31  sinfo_10:06:16  sinfo_10:07:02  sinfo_10:07:47
 sinfo_10:05:01  sinfo_10:05:46  sinfo_10:06:31  sinfo_10:07:17
 
 5. monitor new files in a directory and copy it to another folder
-#!/bin/bash
-
-inotifywait -m $SCRATCH/dailys -e create |
-    while read file; do
-       echo "csv file $file" # If so, do your thing here!
-       cp -vu $SCRATCH/dailys/*.csv $SCRATCH/dailys_copy/
-       #docker cp $file 059:/usr/share/logstash/dailys/.
-   done
+      
+        #!/bin/bash
+        inotifywait -m $SCRATCH/dailys -e create |
+           while read file; do
+               echo "csv file $file" # If so, do your thing here!
+               cp -vu $SCRATCH/dailys/*.csv $SCRATCH/dailys_copy/
+               #docker cp $file 059:/usr/share/logstash/dailys/.
+           done
