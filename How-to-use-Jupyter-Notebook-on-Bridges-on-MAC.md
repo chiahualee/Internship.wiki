@@ -8,7 +8,7 @@
 
 3. Load relevant modules
         
-        load AI/anaconda3-5.1.0_gpu
+        module load AI/anaconda3-5.1.0_gpu
 
 4. start working on that particular virtualenv
         
