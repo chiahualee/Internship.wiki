@@ -59,3 +59,10 @@ Output: inotifywait  inotifywatch
         which inotifywait
 
 Output: /pylon5/cc5fp8p/chiahual/inotify/bin/inotifywait
+
+14. If you directly execute your shell script at this time, you will get this error:
+error while loading shared libraries: libinotifytools.so.0: cannot open shared object file: No such file or directory. This means you have to export the following path 
+
+        echo 'export LD_LIBRARY_PATH=/pylon5/cc5fp8p/chiahual/inotify/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc
+
+ 
