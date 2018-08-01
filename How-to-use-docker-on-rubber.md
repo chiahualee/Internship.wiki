@@ -63,3 +63,10 @@ You can run a new one from existing container like local/logstash:dev and commit
         
         http://rubber.bridges.psc.edu:5601/
 
+
+
+***
+
+* For uploading files to rubber scratch (has larger space)
+
+         scp /Users/chiahualee/Documents/Summer_2018/dashboard/logstash-6.2.4/conf_files/gpu_rubber.conf chiahual@bridges.psc.edu:/pylon5/cc5fp8p/chiahual/.
