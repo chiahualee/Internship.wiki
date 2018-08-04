@@ -34,7 +34,7 @@
 
 3. But we do not directly run with that small script. Instead, we write another script so that multiple batch jobs can be submitted at once using different resources. (Smple Code: [https://github.com/chiahualee/Internship/blob/master/Tutorial/benchmark/benchmark.sh](benchmark.sh))
 
-         ./[benchmark.sh]
+         ./benchmark.sh
 
 4. The output of the jobs are located in the results folder
 
