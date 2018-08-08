@@ -8,3 +8,7 @@
 3. change image tag name
   
        docker tag <old_name> <new_name>
+
+4. see the content in an image
+
+       docker run -it image_name sh
